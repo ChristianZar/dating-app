@@ -1,3 +1,23 @@
 <resources>
     <string name="app_name">Dating App</string>
+
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Password</string>
+    <string name="login_button">Login</string>
+    <string name="login_result"></string>
+
+
+    <string name="email_required">Email is required</string>
+    <string name="password_required">Password is required</string>
+    <string name="logging_in">Logging in...</string>
+    <string name="login_successful">Login successful! Welcome, %1$s</string>
+    <string name="invalid_login">Invalid email or password</string>
+    <string name="connection_error">Connection error: %1$s</string>
+
+    <string name="home_welcome">Welcome to Dating App</string>
+    <string name="my_profile">My Profile</string>
+    <string name="logout">Logout</string>
+
+    <string name="edit_profile">Edit Profile</string>
+    <string name="discover">Discover</string>
 </resources>
